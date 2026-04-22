@@ -1,0 +1,24 @@
+import { Stack } from "expo-router";
+import { MD3LightTheme, PaperProvider } from "react-native-paper";
+import TopDropDownMenu from "./TopDropDownMenu";
+
+const tema = {
+  ...MD3LightTheme,
+  colors: {
+    ...MD3LightTheme.colors,
+    primary: "#b2c3d8",
+    secondary: "#021123",
+    background: "#021123",
+    surface: "#7babe7",
+    onPrimary: "#FFFFFF"
+  }
+};
+
+export default function RootLayout() {
+  return (
+    <PaperProvider theme={tema}>
+      <TopDropDownMenu></TopDropDownMenu>
+      <Stack />
+    </PaperProvider>
+  );
+}
