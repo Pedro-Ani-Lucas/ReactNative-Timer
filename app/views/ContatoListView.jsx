@@ -22,7 +22,7 @@ export default function ContatoListView() {
 
   function abrirFormulario(contato) {
     router.push({
-      pathname: "/ContatoFormView",
+      pathname: "/views/ContatoFormView",
       params: { id: contato.id },
     });
   }
